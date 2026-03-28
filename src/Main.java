@@ -18,10 +18,10 @@ public class Main {
         thread.join();
         thread1.join();
         System.out.println(count.get());*/
-       /* AtomicInteger count = new AtomicInteger(10);
+        AtomicInteger count = new AtomicInteger(10);
         boolean success = count.compareAndSet(100, 200);
         System.out.println(success);
-        System.out.println(count.get());*/
+        System.out.println(count.get());
 
 
 
